@@ -11,9 +11,10 @@ app.secret_key = os.urandom(24)
 DB_PARAMS = {
     "dbname": "postgres",
     "user": "postgres",
-    "password": "17mar2010",
+    "password": "",
     "host": "localhost",
     "port": "5432"
+    #these password and user are local 
     #for this project we use port 5432 and postgreSQL.
 }
 
